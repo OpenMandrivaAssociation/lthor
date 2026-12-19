@@ -4,7 +4,7 @@ Version:	1.4
 Release:	9
 Group:		Development/Other
 License:	Apache
-URL:		https://download.tizendev.org/tools/lthor/
+URL:		https://www.tizen.org/
 Source0:	%{name}_%{version}.tar.gz
 
 BuildRequires:	pkgconfig(libarchive)
